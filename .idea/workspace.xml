@@ -13,37 +13,37 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "qreqit"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;qreqit&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "git@github.com:Dialorsd/Plant-Disease-Detection.git",
-    "accountId": "25b7b35d-e4ba-4a39-b115-17181f5025d3"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;git@github.com:Dialorsd/Plant-Disease-Detection.git&quot;,
+    &quot;accountId&quot;: &quot;25b7b35d-e4ba-4a39-b115-17181f5025d3&quot;
   }
-}]]></component>
+}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.7557830065829834" />
-      <entry key="MS500" value="2.6210672166768862" />
-      <entry key="S2" value="4.787153489545002" />
-      <entry key="S5" value="8.859847792141574" />
-      <entry key="S10" value="14.835074322157805" />
-      <entry key="S30" value="29.29864947841813" />
-      <entry key="S60" value="40.249745293860194" />
-      <entry key="M2" value="52.273368493137916" />
-      <entry key="M5" value="68.82397327425548" />
-      <entry key="M10" value="78.4835974270957" />
-      <entry key="M15" value="82.48081002209629" />
-      <entry key="M30" value="86.96261984889095" />
-      <entry key="H1" value="89.40701999615797" />
-      <entry key="H2" value="90.68429344666681" />
-      <entry key="H4" value="91.33725952954516" />
-      <entry key="D1" value="91.88885730670283" />
-      <entry key="W1" value="91.98410557930957" />
+      <entry key="MS100" value="1.9154302858406813" />
+      <entry key="MS500" value="4.531755385563683" />
+      <entry key="S2" value="11.431638404776765" />
+      <entry key="S5" value="21.90899107049114" />
+      <entry key="S10" value="32.36505078084702" />
+      <entry key="S30" value="50.389420829847595" />
+      <entry key="S60" value="66.51299267049778" />
+      <entry key="M2" value="93.26848937498754" />
+      <entry key="M5" value="136.51287702502626" />
+      <entry key="M10" value="163.39923869945233" />
+      <entry key="M15" value="174.86455590160656" />
+      <entry key="M30" value="187.96355348521777" />
+      <entry key="H1" value="195.2181926599975" />
+      <entry key="H2" value="199.04028794126663" />
+      <entry key="H4" value="201.0025618121924" />
+      <entry key="D1" value="202.6646186348883" />
+      <entry key="W1" value="202.95202732806624" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -65,29 +65,29 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.6886010525911541" />
-      <entry key="MS500" value="2.60065857990766" />
-      <entry key="S2" value="4.776053518647713" />
-      <entry key="S5" value="8.850919535359141" />
-      <entry key="S10" value="14.827790840975695" />
-      <entry key="S30" value="29.29390657408734" />
-      <entry key="S60" value="40.24642362277221" />
-      <entry key="M2" value="52.27110128623162" />
-      <entry key="M5" value="68.82266987740832" />
-      <entry key="M10" value="78.48282012437342" />
-      <entry key="M15" value="82.48025627030705" />
-      <entry key="M30" value="86.96232279468067" />
-      <entry key="H1" value="89.40686591756962" />
-      <entry key="H2" value="90.68421495069937" />
-      <entry key="H4" value="91.33721990842899" />
-      <entry key="D1" value="91.8888506505812" />
-      <entry key="W1" value="91.98410462713642" />
+      <entry key="MS100" value="1.8180327018788514" />
+      <entry key="MS500" value="4.482425178352866" />
+      <entry key="S2" value="11.402548447939758" />
+      <entry key="S5" value="21.887372408937114" />
+      <entry key="S10" value="32.34895000861213" />
+      <entry key="S30" value="50.38066871811198" />
+      <entry key="S60" value="66.50654227556309" />
+      <entry key="M2" value="93.26332068361128" />
+      <entry key="M5" value="136.5095456237028" />
+      <entry key="M10" value="163.39718214049108" />
+      <entry key="M15" value="174.86307386321548" />
+      <entry key="M30" value="187.96274906490044" />
+      <entry key="H1" value="195.21777289077963" />
+      <entry key="H2" value="199.04007343051626" />
+      <entry key="H4" value="201.00245336917155" />
+      <entry key="D1" value="202.66460039338395" />
+      <entry key="W1" value="202.95202471799482" />
     </decayedShown>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 0,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3MojMVxpzSeuvBauApt5rpgakCZ" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -98,12 +98,14 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "feature/beta-app",
+    "git-widget-placeholder": "#6 on main",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "/home/greqit/AndroidStudioProjects/Classify2/Plant-Disease-Detection/src/beta",
     "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm"
   }
@@ -111,6 +113,9 @@
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/src/beta" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/release" />
     </key>
   </component>
   <component name="SharedIndexes">
