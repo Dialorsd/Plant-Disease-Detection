@@ -1,6 +1,6 @@
 import streamlit as st
 from PIL import Image
-from src.predict import load, predict
+from src.predict import load, predict, pretty
 
 st.title("Plant Disease Detection")
 
@@ -10,5 +10,8 @@ file = st.file_uploader("Завантажте фото листка", type=["jpg
 if file:
     img = Image.open(file)
     st.image(img)
-    label, prob = predict(img, model, classes)
-    st.write(f"Результат: {label} ({prob:.1%})")
+    results = predict(img, model, classes)
+    st.subheader("Топ-3 варіанти")
+    for name, p in results:
+        plant, disease = pretty(name)
+        st.progress(p, text=f"{plant} — {disease}: {p:.1%}")
