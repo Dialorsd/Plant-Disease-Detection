@@ -1,22 +1,35 @@
-# PlantGuard — Plant Disease Detection Using Deep Learning
+# Plant Disease Detection
 
-## About the Project
+Сервіс, що за фотографією листка визначає культуру та хворобу за допомогою згорткової нейронної мережі (CNN).
 
-PlantGuard is a deep learning project focused on identifying plant diseases from images of leaves using Convolutional Neural Networks (CNN).
-
-The main goal of the project is to develop a web application that allows users to upload an image of a plant leaf and receive a prediction of its health condition.
-
-The project uses the [PlantVillage dataset](https://www.kaggle.com/datasets/abdallahalidev/plantvillage-dataset) from Kaggle and is developed using Python, TensorFlow, Keras, and Streamlit.
-
-## Project Objectives
-
-The main objectives of this project are:
-
-- Analyze and preprocess plant leaf images from the PlantVillage dataset.
-- Develop and train a Convolutional Neural Network (CNN) for plant disease classification.
-- Implement MobileNetV2 using transfer learning.
-- Evaluate and compare the performance of different deep learning models.
-- Develop a web application using Streamlit.
-- Allow users to upload images of plant leaves for disease detection.
-- Display predicted plant conditions and prediction confidence scores.
-- Provide a simple and user-friendly interface for interacting with the trained model.
+Датасет: [PlantVillage (Kaggle)](https://www.kaggle.com/datasets/abdallahalidev/plantvillage-dataset) — ~54 000 фото, 14 культур, 38 класів.
+## Структура
+```
+notebooks/research.ipynb   EDA, препроцесинг, моделювання, оцінювання
+src/config.py              шляхи та гіперпараметри
+src/data.py                завантаження даних, аугментація
+src/model.py               baseline CNN, MobileNetV2
+src/train.py               навчання
+src/predict.py             інференс
+app.py                     Streamlit-прототип
+docs/                      план проєкту, презентація
+```
+Інференс з консолі: `python -m src.predict leaf.jpg`
+## Запуск
+```bash
+pip install -r requirements.txt
+kaggle datasets download -d abdallahalidev/plantvillage-dataset -p data --unzip
+python -m src.train
+streamlit run app.py
+```
+## Результати
+| Модель | Accuracy | Macro F1 | ROC-AUC |
+|---|---|---|---|
+| Baseline CNN | _заповнити_ | _заповнити_ | _заповнити_ |
+| MobileNetV2 + fine-tune | _заповнити_ | _заповнити_ | _заповнити_ |
+## Команда
+| Учасник | Роль |
+|---|---|
+| _ім'я_ | Дослідження даних, ноутбук, моделювання |
+| _ім'я_ | Python-скрипти `../../../../../Downloads/tm3_app-docs(3) (3)/tm3_app-docs/release/src`, пайплайн навчання |
+| _ім'я_ | Streamlit-застосунок, документація, презентація |
