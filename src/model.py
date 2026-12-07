@@ -20,7 +20,7 @@ def build_model(num_classes):
         L.Dropout(0.4),
         L.Dense(num_classes, activation="softmax"),
     ])
-    model.compile("adam", "categorical_crossentropy", ["accuracy"])
+    model.compile(optimizer="adam", loss="categorical_crossentropy", metrics=["accuracy"])
     return model
 def build_mobilenet(num_classes):
     base = tf.keras.applications.MobileNetV2(
