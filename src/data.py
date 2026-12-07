@@ -18,8 +18,8 @@ def load_datasets(data_dir=C.DATA_DIR):
     test = val_full.skip(n // 2)
 
     train = train.shuffle(1000, seed=C.SEED).prefetch(AUTOTUNE)
-    val = val.cache().prefetch(AUTOTUNE)
-    test = test.cache().prefetch(AUTOTUNE)
+    val = val.prefetch(AUTOTUNE)
+    test = test.prefetch(AUTOTUNE)
     return train, val, test, class_names
 
 
