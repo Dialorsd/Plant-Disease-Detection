@@ -6,7 +6,7 @@ from src.model import build_mobilenet
 
 
 def compile_model(model, lr):
-    model.compile(tf.keras.optimizers.Adam(lr), "categorical_crossentropy", ["accuracy"])
+    model.compile(optimizer=tf.keras.optimizers.Adam(lr), loss="categorical_crossentropy", metrics=["accuracy"])
 
 
 def main():
